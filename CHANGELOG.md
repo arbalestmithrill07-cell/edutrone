@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.1.0 — Phase 1 UI prototype (2026-12-04)
+- Deployed to https://edutrone.vercel.app (2026-12-07)
 - Brand system: tokens, dark/light themes, EduTrone logo, Powered by Evotrone badge
 - Marketing site with pricing, FAQ, SEO metadata, OG image, sitemap and robots
 - App shell with role-aware sidebar, command palette and AI assistant panel
