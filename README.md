@@ -2,6 +2,8 @@
 
 **Enroll, engage, educate.** — AI automation for education. Powered by Evotrone.
 
+**Live demo:** https://edutrone.vercel.app (choose a demo role, no password needed)
+
 ## Run locally
 ```powershell
 pnpm install

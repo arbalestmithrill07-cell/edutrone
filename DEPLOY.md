@@ -10,6 +10,11 @@ sitemap, robots, the Settings → Domain card) comes from `lib/site.ts`:
 
 So you can share the free link today and switch to a custom domain later without code changes.
 
+## Automatic deploys
+
+The GitHub repo is connected to Vercel: every push to `master` updates https://edutrone.vercel.app.
+Pushes to other branches create preview deployments. The manual steps below are only a fallback.
+
 ## 1. Publish a free shareable link (Vercel)
 
 One-time: create a free account at https://vercel.com (sign up with GitHub or email).
